@@ -1,9 +1,9 @@
-# Elements of Matrix Analysis for Data Science
+# Matrix Methods in Data Analysis
 
 
 
 
-This is the GitHub repository of Linear Algebra and Optimization for Machine Learning.
+This is the GitHub repository of Matrix Methods in Data Analysis.
 
 ## Contents:
 
